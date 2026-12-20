@@ -1,0 +1,6 @@
+{
+  "appId": "com.shreyansh.slicerealm",
+  "appName": "Slice Realm",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
