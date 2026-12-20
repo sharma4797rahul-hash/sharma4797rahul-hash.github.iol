@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<title>Slice Realm</title>
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="pip"><div id="mirror"><video id="cam" playsinline muted></video><canvas id="sk"></canvas></div></div>
+
+<div id="hud">
+  <div id="status"></div>
+  <div id="score">Sliced: 0</div>
+</div>
+
+<div id="panel">
+  <button id="calib">Calibrate</button>
+  <label>Slash sens <input id="sens" type="range" min="0.5" max="2" step="0.1" value="1"></label>
+  <label><input id="flip" type="checkbox"> Flip turn</label>
+  <button id="reset">Reset map</button>
+</div>
+
+<div id="joy"><div id="stick"></div></div>
+<div id="turn"><button id="tl">&#10226;</button><button id="tr">&#10227;</button></div>
+
+<div id="menu">
+  <div class="card">
+    <h1>SLICE REALM</h1>
+    <p class="sub">First-person magic. Your real hands are the blades.</p>
+    <button id="startCam" class="big">Start with body tracking</button>
+    <button id="startPlain" class="big alt">Play without camera</button>
+    <div id="menuMsg"></div>
+    <ul>
+      <li>Prop the phone up (landscape), step back until your whole body is in frame.</li>
+      <li>Stay still for the 3-second calibration, then step forward / back / sideways to walk. Twist your shoulders to turn.</li>
+      <li>Swipe a hand fast across the screen to slice. Slice low through a wall and everything above it falls.</li>
+      <li>No camera: drag your finger to slash, joystick to walk, arrow buttons to turn (or WASD + arrows + mouse).</li>
+    </ul>
+  </div>
+</div>
+
+<script type="module" src="game.js"></script>
+</body>
+</html>
